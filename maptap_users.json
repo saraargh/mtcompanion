@@ -6131,8 +6131,47 @@
     }
   },
   "1318972577401540699": {
+    "556515654681755670": {
+      "total_points": 2418,
+      "days_played": 3,
+      "best_streak": 3,
+      "personal_best": {
+        "score": 870,
+        "date": "2026-11-27"
+      },
+      "personal_low": {
+        "score": 743,
+        "date": "2026-11-26"
+      }
+    },
+    "138892857946800128": {
+      "total_points": 3409,
+      "days_played": 4,
+      "best_streak": 4,
+      "personal_best": {
+        "score": 983,
+        "date": "2026-11-27"
+      },
+      "personal_low": {
+        "score": 763,
+        "date": "2026-11-26"
+      }
+    },
+    "1319003786722676903": {
+      "total_points": 4098,
+      "days_played": 4,
+      "best_streak": 4,
+      "personal_best": {
+        "score": 847,
+        "date": "2026-11-27"
+      },
+      "personal_low": {
+        "score": 757,
+        "date": "2026-11-29"
+      }
+    },
     "133012205170982913": {
-      "total_points": 2613,
+      "total_points": 4990,
       "days_played": 3,
       "best_streak": 3,
       "personal_best": {
@@ -6140,47 +6179,8 @@
         "date": "2026-11-28"
       },
       "personal_low": {
-        "score": 845,
-        "date": "2026-11-27"
-      }
-    },
-    "138892857946800128": {
-      "total_points": 2646,
-      "days_played": 3,
-      "best_streak": 3,
-      "personal_best": {
-        "score": 983,
-        "date": "2026-11-27"
-      },
-      "personal_low": {
-        "score": 787,
+        "score": 766,
         "date": "2026-11-29"
-      }
-    },
-    "1319003786722676903": {
-      "total_points": 1670,
-      "days_played": 2,
-      "best_streak": 2,
-      "personal_best": {
-        "score": 847,
-        "date": "2026-11-28"
-      },
-      "personal_low": {
-        "score": 823,
-        "date": "2026-11-29"
-      }
-    },
-    "556515654681755670": {
-      "total_points": 870,
-      "days_played": 1,
-      "best_streak": 1,
-      "personal_best": {
-        "score": 870,
-        "date": "2026-11-28"
-      },
-      "personal_low": {
-        "score": 870,
-        "date": "2026-11-28"
       }
     }
   }
