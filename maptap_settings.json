@@ -646,9 +646,9 @@
     "admin_role_ids": [],
     "timezone": "America/New_York",
     "server_streak": {
-      "current": 65,
-      "best": 65,
-      "last_score_date": "2026-11-29"
+      "current": 66,
+      "best": 66,
+      "last_score_date": "2026-11-30"
     },
     "alerts": {
       "daily_post_enabled": true,
