@@ -744,9 +744,9 @@
     ],
     "timezone": "America/New_York",
     "server_streak": {
-      "current": 67,
+      "current": 66,
       "best": 103,
-      "last_score_date": "2026-12-01"
+      "last_score_date": "2026-11-30"
     },
     "alerts": {
       "daily_post_enabled": true,
@@ -778,11 +778,11 @@
       "date_range": 0
     },
     "last_run": {
-      "daily_post": "2026-11-30",
+      "daily_post": "2026-12-01",
       "daily_scoreboard": "2026-11-30",
       "weekly_roundup": "2026-11-29",
       "rivalry": "2026-11-30",
-      "monthly_leaderboard": "2026-11-01"
+      "monthly_leaderboard": "2026-12-01"
     }
   },
   "264137661340581888": {
@@ -876,11 +876,11 @@
       "date_range": 0
     },
     "last_run": {
-      "daily_post": "2026-11-30",
+      "daily_post": "2026-12-01",
       "daily_scoreboard": "2026-11-30",
       "weekly_roundup": "2026-11-29",
       "rivalry": "2026-11-30",
-      "monthly_leaderboard": "2026-11-01"
+      "monthly_leaderboard": "2026-12-01"
     }
   },
   "1503675560126054440": {
@@ -2292,7 +2292,7 @@
       "date_range": 0
     },
     "last_run": {
-      "daily_post": "2026-11-30",
+      "daily_post": "2026-12-01",
       "daily_scoreboard": "2026-11-30",
       "weekly_roundup": "2026-11-29",
       "rivalry": "2026-11-30",
