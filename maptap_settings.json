@@ -3843,7 +3843,7 @@
   },
   "705584141055295518": {
     "enabled": true,
-    "channel_id": null,
+    "channel_id": 1577519931996508242,
     "admin_role_ids": [],
     "timezone": "Europe/London",
     "server_streak": {
