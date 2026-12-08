@@ -4079,7 +4079,7 @@
     }
   },
   "312765482786750464": {
-    "enabled": false,
+    "enabled": true,
     "channel_id": 689684753238327370,
     "admin_role_ids": [
       858048135724531762
