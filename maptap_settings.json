@@ -4031,7 +4031,7 @@
   },
   "1579957411228287038": {
     "enabled": true,
-    "channel_id": null,
+    "channel_id": 1579957412394176695,
     "admin_role_ids": [],
     "timezone": "Europe/London",
     "server_streak": {
@@ -4072,7 +4072,7 @@
       "daily_post": null,
       "daily_scoreboard": null,
       "weekly_roundup": null,
-      "rivalry": "2026-12-08",
+      "rivalry": null,
       "monthly_leaderboard": null
     }
   },
