@@ -4086,14 +4086,14 @@
     ],
     "timezone": "America/Chicago",
     "server_streak": {
-      "current": 1,
-      "best": 1,
-      "last_score_date": "2026-12-08"
+      "current": 0,
+      "best": 0,
+      "last_score_date": null
     },
     "alerts": {
       "daily_post_enabled": false,
       "daily_scoreboard_enabled": false,
-      "weekly_roundup_enabled": true,
+      "weekly_roundup_enabled": false,
       "rivalry_enabled": true,
       "monthly_leaderboard_enabled": true,
       "zero_score_roasts_enabled": true,
