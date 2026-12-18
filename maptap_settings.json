@@ -4131,7 +4131,7 @@
     "enabled": true,
     "channel_id": 1580251115617001482,
     "admin_role_ids": [],
-    "timezone": "Europe/London",
+    "timezone": "America/New_York",
     "server_streak": {
       "current": 10,
       "best": 10,
