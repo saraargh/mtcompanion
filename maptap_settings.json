@@ -3753,9 +3753,9 @@
     ],
     "timezone": "America/New_York",
     "server_streak": {
-      "current": 24,
-      "best": 24,
-      "last_score_date": "2026-12-20"
+      "current": 25,
+      "best": 25,
+      "last_score_date": "2026-12-21"
     },
     "alerts": {
       "daily_post_enabled": true,
