@@ -4285,7 +4285,7 @@
       "daily_scoreboard_enabled": true,
       "weekly_roundup_enabled": true,
       "rivalry_enabled": true,
-      "monthly_leaderboard_enabled": true,
+      "monthly_leaderboard_enabled": false,
       "zero_score_roasts_enabled": false,
       "pb_messages_enabled": false,
       "perfect_score_enabled": false
