@@ -4287,7 +4287,7 @@
       "rivalry_enabled": true,
       "monthly_leaderboard_enabled": true,
       "zero_score_roasts_enabled": true,
-      "pb_messages_enabled": true,
+      "pb_messages_enabled": false,
       "perfect_score_enabled": false
     },
     "emojis": {
