@@ -4282,7 +4282,7 @@
     },
     "alerts": {
       "daily_post_enabled": true,
-      "daily_scoreboard_enabled": true,
+      "daily_scoreboard_enabled": false,
       "weekly_roundup_enabled": false,
       "rivalry_enabled": false,
       "monthly_leaderboard_enabled": false,
