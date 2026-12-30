@@ -3699,9 +3699,9 @@
     ],
     "timezone": "Europe/London",
     "server_streak": {
-      "current": 2,
+      "current": 3,
       "best": 19,
-      "last_score_date": "2026-12-29"
+      "last_score_date": "2026-12-30"
     },
     "alerts": {
       "daily_post_enabled": true,
