@@ -6098,16 +6098,16 @@
       }
     },
     "693109220786176000": {
-      "total_points": 10321,
-      "days_played": 12,
-      "best_streak": 2,
+      "total_points": 10753,
+      "days_played": 13,
+      "best_streak": 3,
       "personal_best": {
         "score": 935,
         "date": "2026-12-02"
       },
       "personal_low": {
-        "score": 643,
-        "date": "2026-12-04"
+        "score": 432,
+        "date": "2026-12-31"
       }
     }
   },
