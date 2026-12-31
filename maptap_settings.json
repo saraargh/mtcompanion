@@ -3800,9 +3800,9 @@
     "admin_role_ids": [],
     "timezone": "Europe/London",
     "server_streak": {
-      "current": 28,
+      "current": 1,
       "best": 28,
-      "last_score_date": "2026-12-29"
+      "last_score_date": "2026-12-31"
     },
     "alerts": {
       "daily_post_enabled": true,
